@@ -1,0 +1,51 @@
+# Eclipse files
+.project
+.classpath
+.settings/
+
+# Maven target directory (dove vengono messi i .class, jar ecc)
+target/
+
+# Gradle build directory (se usi Gradle)
+build/
+
+# IntelliJ IDEA files (se mai apri con IntelliJ)
+.idea/
+*.iml
+
+# Log files
+*.log
+
+# Eclipse specific metadata
+.metadata/
+*.tmp
+*.bak
+*.swp
+
+# Spring Boot specific
+spring-boot-*.jar
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Java class files
+*.class
+
+# Compiled JAR files
+*.jar
+
+# Compiled WAR files
+*.war
+
+# Compiled EAR files
+*.ear
+
+# Package distribution
+*.zip
+*.tar.gz
+*.rar
+
+# Others
+*.cache
+*.hprof
